@@ -147,7 +147,7 @@ Three findings:
 
 ## 7. Reproducibility
 
-- Repository: `https://github.com/<USER>/triagegeist`
+- Repository: `https://github.com/amal0307/triagegeist.git`
 - Environment: `requirements.txt` (pinned)
 - Seeds: `SEED=17` in `src/config.py`
 - One-command rebuild:
