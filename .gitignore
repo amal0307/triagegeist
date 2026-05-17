@@ -1,0 +1,39 @@
+# Data — never commit
+data/raw/
+data/interim/
+data/processed/
+*.xpt
+*.dta
+*.sav
+*.csv.gz
+
+# Models / runs
+runs/
+models/*.pkl
+models/*.joblib
+*.lgb
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Notebooks output
+notebooks/*-out.ipynb
+
+# Writeup figures (regenerable)
+writeup/figures/*.png
+writeup/figures/*.pdf
+
+# Streamlit cache
+.streamlit/
